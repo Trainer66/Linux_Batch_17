@@ -1,1 +1,1 @@
-"#!/bin/bash\necho 'Hello Linux'" 
+"this repo is hacked'"  
